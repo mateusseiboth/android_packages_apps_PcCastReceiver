@@ -75,22 +75,20 @@ class MiracastSink(private val context: Context) : Receiver {
 
     private val approver =
         object : ExternalApproverRequestListener {
-            override fun onAttached(deviceAddress: MacAddress?) {}
+            override fun onAttached(deviceAddress: MacAddress) {}
 
-            override fun onDetached(deviceAddress: MacAddress?, reason: Int) {
+            override fun onDetached(deviceAddress: MacAddress, reason: Int) {
                 val isKept = reason == ExternalApproverRequestListener.APPROVER_DETACH_REASON_REMOVE ||
                     reason == ExternalApproverRequestListener.APPROVER_DETACH_REASON_FAILURE
                 if (isRunning && isKept) handler.post { addApprover() }
             }
 
-            // The framework passes the peer from its peer list, which can miss a device it has not seen yet.
-            override fun onConnectionRequested(requestType: Int, config: WifiP2pConfig?, device: WifiP2pDevice?) {
-                val request = config ?: return
-                onRequest(request, device ?: WifiP2pDevice().apply { deviceAddress = request.deviceAddress })
+            override fun onConnectionRequested(requestType: Int, config: WifiP2pConfig, device: WifiP2pDevice) {
+                onRequest(config, device)
             }
 
-            override fun onPinGenerated(deviceAddress: MacAddress?, pin: String?) {
-                if (pin.isNullOrEmpty()) return
+            override fun onPinGenerated(deviceAddress: MacAddress, pin: String) {
+                if (pin.isEmpty()) return
                 Notifier.showPin(context, accepted?.name ?: context.getString(R.string.unknown_device), pin)
             }
         }
