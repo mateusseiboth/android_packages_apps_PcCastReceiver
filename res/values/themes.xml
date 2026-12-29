@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PcCastReceiver" parent="@android:style/Theme.Material.Light.NoActionBar" />
+
+    <!-- The player and mirror windows: black around the picture. -->
+    <style name="Theme.PcCastReceiver.Video" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorBackground">@android:color/black</item>
+    </style>
+
+    <color name="icon_background">#FF0B8043</color>
+    <color name="icon_foreground">#FFFFFFFF</color>
+</resources>

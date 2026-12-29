@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Runtime permissions PcCastReceiver holds from the start: its notifications, nearby Wi-Fi devices (screen
+     mirroring over Wi-Fi Direct) and the local network (the media renderer). Nothing listens until the person
+     turns receiving on. -->
+<exceptions>
+    <exception package="org.lineageos.pccastreceiver">
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
+        <permission name="android.permission.NEARBY_WIFI_DEVICES" fixed="false" />
+        <permission name="android.permission.ACCESS_LOCAL_NETWORK" fixed="false" />
+    </exception>
+</exceptions>

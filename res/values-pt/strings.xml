@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Receptor de transmissão</string>
+    <string name="tile_label">Receber transmissões</string>
+    <string name="player_title">Transmitindo</string>
+    <string name="mirror_title">Espelhamento de tela</string>
+
+    <string name="channel_requests">Pedidos de transmissão</string>
+    <string name="channel_messages">Mensagens</string>
+    <string name="channel_receiving">Recebendo</string>
+
+    <string name="receiving_until">Recebendo transmissões até %1$s</string>
+    <string name="receiving_until_off">Recebendo transmissões até você desligar</string>
+    <string name="turn_off">Desligar</string>
+    <string name="accept">Aceitar</string>
+    <string name="decline">Recusar</string>
+    <string name="pin_title">PIN %1$s</string>
+    <string name="pin_text">Digite %2$s em %1$s para concluir a conexão.</string>
+
+    <string name="device_name">Os celulares veem este computador como %1$s</string>
+    <string name="receive_title">Receber transmissões</string>
+    <string name="mode_off">Desligado</string>
+    <string name="mode_ten_minutes">Por 10 minutos</string>
+    <string name="mode_until_off">Até eu desligar</string>
+    <string name="kinds_title">O que receber</string>
+    <string name="kind_media">Vídeos, músicas e fotos de apps</string>
+    <string name="kind_media_summary">Num aparelho na mesma rede, use o botão de transmitir de um app como VLC, BubbleUPnP ou a galeria.</string>
+    <string name="kind_screen">Espelhamento de tela</string>
+    <string name="kind_screen_summary">No celular, abra Smart View, Transmitir ou Espelhamento de tela e escolha este computador.</string>
+    <string name="kind_screen_needs_wifi_direct">Precisa do Wi-Fi Direct. Ligue em Preferências de Wi-Fi e reinicie. Alguns adaptadores de Wi-Fi não têm esse recurso.</string>
+    <string name="open_wifi_preferences">Preferências de Wi-Fi</string>
+    <string name="protected_note">Vídeos protegidos, como os de apps de streaming, não aparecem aqui. O Google Cast não é compatível.</string>
+
+    <string name="mirror_request_title">%1$s quer mostrar a tela</string>
+    <string name="mirror_request_text">Aceite para mostrar numa janela deste computador.</string>
+    <string name="mirror_connecting">Conectando a %1$s</string>
+    <string name="mirror_failed">Não foi possível mostrar a tela de %1$s. Tente de novo no outro aparelho.</string>
+    <string name="unknown_device">Um aparelho próximo</string>
+</resources>

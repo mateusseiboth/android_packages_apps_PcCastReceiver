@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dlna_request_title">Reproduzir neste computador?</string>
+    <string name="dlna_request_named">Um aparelho da sua rede quer reproduzir %1$s.</string>
+    <string name="dlna_request_video">Um aparelho da sua rede quer reproduzir um vídeo.</string>
+    <string name="dlna_request_audio">Um aparelho da sua rede quer tocar música.</string>
+    <string name="dlna_request_image">Um aparelho da sua rede quer mostrar uma foto.</string>
+    <string name="dlna_play_failed">Não foi possível reproduzir %1$s. Tente de novo ou escolha outro arquivo.</string>
+    <string name="dlna_play_failed_untitled">Não foi possível reproduzir este arquivo. Tente de novo ou escolha outro arquivo.</string>
+    <string name="dlna_audio_untitled">Música de outro aparelho</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Media from apps (DLNA) -->
+    <string name="dlna_request_title">Play on this computer?</string>
+    <string name="dlna_request_named">A device on your network wants to play %1$s.</string>
+    <string name="dlna_request_video">A device on your network wants to play a video.</string>
+    <string name="dlna_request_audio">A device on your network wants to play music.</string>
+    <string name="dlna_request_image">A device on your network wants to show a photo.</string>
+    <string name="dlna_play_failed">Couldn\'t play %1$s. Try again or pick another file.</string>
+    <string name="dlna_play_failed_untitled">Couldn\'t play this file. Try again or pick another file.</string>
+    <string name="dlna_audio_untitled">Music from another device</string>
+</resources>

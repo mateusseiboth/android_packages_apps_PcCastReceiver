@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cast receiver</string>
+    <string name="tile_label">Receive casts</string>
+    <string name="player_title">Casting</string>
+    <string name="mirror_title">Screen mirroring</string>
+
+    <!-- Notification channels -->
+    <string name="channel_requests">Cast requests</string>
+    <string name="channel_messages">Messages</string>
+    <string name="channel_receiving">Receiving</string>
+
+    <!-- Notifications -->
+    <string name="receiving_until">Receiving casts until %1$s</string>
+    <string name="receiving_until_off">Receiving casts until you turn it off</string>
+    <string name="turn_off">Turn off</string>
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+    <string name="pin_title">PIN %1$s</string>
+    <string name="pin_text">Type %2$s on %1$s to finish connecting.</string>
+
+    <!-- Main window -->
+    <string name="device_name">Phones see this computer as %1$s</string>
+    <string name="receive_title">Receive casts</string>
+    <string name="mode_off">Off</string>
+    <string name="mode_ten_minutes">For 10 minutes</string>
+    <string name="mode_until_off">Until I turn it off</string>
+    <string name="kinds_title">What to receive</string>
+    <string name="kind_media">Videos, music and photos from apps</string>
+    <string name="kind_media_summary">On a device on the same network, use the cast or play to button of an app like VLC, BubbleUPnP or the gallery.</string>
+    <string name="kind_screen">Screen mirroring</string>
+    <string name="kind_screen_summary">On the phone, open Smart View, Cast or Screen mirroring and pick this computer.</string>
+    <string name="kind_screen_needs_wifi_direct">Needs Wi-Fi Direct. Turn it on in Wi-Fi preferences, then restart. Some Wi-Fi adapters can\'t do it.</string>
+    <string name="open_wifi_preferences">Wi-Fi preferences</string>
+    <string name="protected_note">Protected videos, like those of streaming apps, can\'t be shown here. Google Cast isn\'t supported.</string>
+
+    <!-- Screen mirroring -->
+    <string name="mirror_request_title">%1$s wants to show its screen</string>
+    <string name="mirror_request_text">Accept to show it in a window on this computer.</string>
+    <string name="mirror_connecting">Connecting to %1$s</string>
+    <string name="mirror_failed">Couldn\'t show the screen of %1$s. Try again on the other device.</string>
+    <string name="unknown_device">A nearby device</string>
+</resources>

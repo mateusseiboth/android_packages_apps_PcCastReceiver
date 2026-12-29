@@ -1,0 +1,52 @@
+// PcCastReceiver: the computer as a screen for phones and other devices. Two receivers in one app: a DLNA/UPnP
+// media renderer (phone apps push a video, song or photo, which plays in a window) and a Miracast sink (screen
+// mirroring over Wi-Fi Direct). Off until the person turns receiving on.
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "PcCastReceiver",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    system_ext_specific: true,
+    static_libs: [
+        "androidx.core_core",
+        "androidx.activity_activity",
+        "androidx.activity_activity-compose",
+        "androidx.lifecycle_lifecycle-runtime-compose",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.foundation_foundation-layout",
+        "androidx.compose.material3_material3",
+        "kotlinx_coroutines_android",
+    ],
+    required: [
+        "default-permissions-pccastreceiver.xml",
+        "preinstalled-packages-pccastreceiver.xml",
+    ],
+    optimize: {
+        optimize: true,
+        shrink_resources: true,
+    },
+}
+
+// Notifications, nearby Wi-Fi devices (Wi-Fi Direct) and the local network are allowed from the first start.
+prebuilt_etc {
+    name: "default-permissions-pccastreceiver.xml",
+    src: "etc/default-permissions-pccastreceiver.xml",
+    sub_dir: "default-permissions",
+    system_ext_specific: true,
+}
+
+// Only the people's users get the app: never the headless system user (the login screen).
+prebuilt_etc {
+    name: "preinstalled-packages-pccastreceiver.xml",
+    src: "etc/preinstalled-packages-pccastreceiver.xml",
+    sub_dir: "sysconfig",
+    system_ext_specific: true,
+}
