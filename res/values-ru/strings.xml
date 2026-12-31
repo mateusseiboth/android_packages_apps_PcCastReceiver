@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Приём трансляций</string>
+    <string name="tile_label">Принимать трансляции</string>
+    <string name="player_title">Трансляция</string>
+    <string name="mirror_title">Зеркалирование экрана</string>
+
+    <!-- Notification channels -->
+    <string name="channel_requests">Запросы на трансляцию</string>
+    <string name="channel_messages">Сообщения</string>
+    <string name="channel_receiving">Приём</string>
+
+    <!-- Notifications -->
+    <string name="receiving_until">Приём трансляций до %1$s</string>
+    <string name="receiving_until_off">Приём трансляций, пока вы не отключите его</string>
+    <string name="turn_off">Выключить</string>
+    <string name="accept">Принять</string>
+    <string name="decline">Отклонить</string>
+    <string name="pin_title">PIN-код %1$s</string>
+    <string name="pin_text">Введите %2$s на устройстве %1$s, чтобы завершить подключение.</string>
+
+    <!-- Main window -->
+    <string name="device_name">Телефоны видят этот компьютер как %1$s</string>
+    <string name="receive_title">Принимать трансляции</string>
+    <string name="mode_off">Выкл.</string>
+    <string name="mode_ten_minutes">10 минут</string>
+    <string name="mode_until_off">Пока я не выключу</string>
+    <string name="kinds_title">Что принимать</string>
+    <string name="kind_media">Видео, музыку и фото из приложений</string>
+    <string name="kind_media_summary">На устройстве в той же сети нажмите кнопку трансляции или «воспроизвести на» в приложении вроде VLC, BubbleUPnP или галереи.</string>
+    <string name="kind_screen">Зеркалирование экрана</string>
+    <string name="kind_screen_summary">На телефоне откройте Smart View, «Трансляция» или «Зеркалирование экрана» и выберите этот компьютер.</string>
+    <string name="kind_screen_needs_wifi_direct">Требуется Wi-Fi Direct. Включите его в настройках Wi-Fi, затем перезагрузите компьютер. Некоторые адаптеры Wi-Fi его не поддерживают.</string>
+    <string name="open_wifi_preferences">Настройки Wi-Fi</string>
+    <string name="protected_note">Защищённые видео, например из стриминговых приложений, здесь показать нельзя. Google Cast не поддерживается.</string>
+
+    <!-- Screen mirroring -->
+    <string name="mirror_request_title">%1$s хочет показать свой экран</string>
+    <string name="mirror_request_text">Примите, чтобы показать его в окне на этом компьютере.</string>
+    <string name="mirror_connecting">Подключение к %1$s</string>
+    <string name="mirror_failed">Не удалось показать экран %1$s. Повторите попытку на другом устройстве.</string>
+    <string name="unknown_device">Устройство поблизости</string>
+</resources>
