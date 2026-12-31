@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Media from apps (DLNA) -->
+    <string name="dlna_request_title">Воспроизвести на этом компьютере?</string>
+    <string name="dlna_request_named">Устройство в вашей сети хочет воспроизвести %1$s.</string>
+    <string name="dlna_request_video">Устройство в вашей сети хочет воспроизвести видео.</string>
+    <string name="dlna_request_audio">Устройство в вашей сети хочет воспроизвести музыку.</string>
+    <string name="dlna_request_image">Устройство в вашей сети хочет показать фото.</string>
+    <string name="dlna_play_failed">Не удалось воспроизвести %1$s. Повторите попытку или выберите другой файл.</string>
+    <string name="dlna_play_failed_untitled">Не удалось воспроизвести этот файл. Повторите попытку или выберите другой файл.</string>
+    <string name="dlna_audio_untitled">Музыка с другого устройства</string>
+</resources>
