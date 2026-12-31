@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مستقبل البث</string>
+    <string name="tile_label">استقبال البث</string>
+    <string name="player_title">جارٍ البث</string>
+    <string name="mirror_title">انعكاس الشاشة</string>
+
+    <!-- Notification channels -->
+    <string name="channel_requests">طلبات البث</string>
+    <string name="channel_messages">الرسائل</string>
+    <string name="channel_receiving">الاستقبال</string>
+
+    <!-- Notifications -->
+    <string name="receiving_until">استقبال البث حتى %1$s</string>
+    <string name="receiving_until_off">استقبال البث حتى تقوم بإيقافه</string>
+    <string name="turn_off">إيقاف التشغيل</string>
+    <string name="accept">قبول</string>
+    <string name="decline">رفض</string>
+    <string name="pin_title">رمز PIN: %1$s</string>
+    <string name="pin_text">اكتب %2$s على %1$s لإتمام الاتصال.</string>
+
+    <!-- Main window -->
+    <string name="device_name">ترى الهواتف هذا الحاسوب باسم %1$s</string>
+    <string name="receive_title">استقبال البث</string>
+    <string name="mode_off">متوقف</string>
+    <string name="mode_ten_minutes">لمدة 10 دقائق</string>
+    <string name="mode_until_off">حتى أقوم بإيقافه</string>
+    <string name="kinds_title">ما الذي يتم استقباله</string>
+    <string name="kind_media">الفيديوهات والموسيقى والصور من التطبيقات</string>
+    <string name="kind_media_summary">على جهاز متصل بالشبكة نفسها، استخدم زر البث أو التشغيل إلى جهاز في تطبيق مثل VLC أو BubbleUPnP أو المعرض.</string>
+    <string name="kind_screen">انعكاس الشاشة</string>
+    <string name="kind_screen_summary">على الهاتف، افتح Smart View أو Cast أو انعكاس الشاشة واختر هذا الحاسوب.</string>
+    <string name="kind_screen_needs_wifi_direct">يتطلب Wi-Fi Direct. فعّله في تفضيلات Wi-Fi، ثم أعد التشغيل. لا تدعم بعض محولات Wi-Fi هذه الميزة.</string>
+    <string name="open_wifi_preferences">تفضيلات Wi-Fi</string>
+    <string name="protected_note">لا يمكن عرض الفيديوهات المحمية، مثل تلك الموجودة في تطبيقات البث. لا يُدعم Google Cast.</string>
+
+    <!-- Screen mirroring -->
+    <string name="mirror_request_title">يريد %1$s عرض شاشته</string>
+    <string name="mirror_request_text">اقبل لعرضها في نافذة على هذا الحاسوب.</string>
+    <string name="mirror_connecting">جارٍ الاتصال بـ %1$s</string>
+    <string name="mirror_failed">تعذّر عرض شاشة %1$s. حاول مرة أخرى على الجهاز الآخر.</string>
+    <string name="unknown_device">جهاز قريب</string>
+</resources>
